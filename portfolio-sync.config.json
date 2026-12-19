@@ -1,0 +1,28 @@
+{
+  "owner": "comp3ngrBasit",
+  "_help": "Read by scripts/sync-github.mjs. A new public repo appears on the site when it has at least one topic listed under topicMap. A new folder inside a container repo appears automatically under that container's category; put <!-- portfolio: category-id --> in its README to choose another category, or <!-- portfolio: hide --> to keep it off the site.",
+  "containers": {
+    "applied-ai-ml-projects": "ai-machine-learning",
+    "supply-chain-optimization-toolkit": "supply-chain",
+    "client-web-applications": "web-applications"
+  },
+  "ignore": [
+    "comp3ngrBasit",
+    "applied-ai-ml-projects/urban-mobility-intelligence",
+    "linkedoff"
+  ],
+  "hideTopic": "portfolio-hide",
+  "topicMap": {
+    "ai-machine-learning": ["machine-learning", "deep-learning", "artificial-intelligence", "ai", "ml", "llm", "nlp", "time-series-forecasting", "forecasting"],
+    "data-engineering": ["data-engineering", "etl", "elt", "airflow", "dbt", "data-pipeline", "data-warehouse"],
+    "data-science": ["data-science", "data-analysis", "analytics", "statistics", "eda"],
+    "ai-automation": ["ai-automation", "automation", "n8n", "ai-agents", "agents", "rag", "chatbot"],
+    "computer-vision": ["computer-vision", "yolo", "opencv", "object-detection", "pose-estimation"],
+    "supply-chain": ["supply-chain", "inventory-management", "inventory-optimization", "demand-forecasting", "procurement"],
+    "logistics": ["logistics", "vehicle-routing", "warehouse", "fleet-management", "routing"],
+    "geospatial-intelligence": ["geospatial", "gis", "postgis", "maps"],
+    "web-applications": ["web-development", "nextjs", "website", "web-app", "saas"],
+    "qa-security": ["qa", "security", "testing", "owasp", "test-automation"],
+    "learning-research": ["research", "study", "learning", "coursework"]
+  }
+}
